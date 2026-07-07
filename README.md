@@ -1,6 +1,6 @@
 <div align="center">
   <img height="150" src="https://avatars.githubusercontent.com/u/115103555?v=4" style="border-radius: 50%;" />
-  <h1>Hello World, I'm Adrian ✨</h1>
+  <h1>Hello World, I'm Adrian</h1>
   
   <p>
     <a href="https://www.linkedin.com/in/adrian-c-r/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
