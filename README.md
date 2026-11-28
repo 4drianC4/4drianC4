@@ -4,7 +4,7 @@
   </a>
 
   <a href="https://4drianc4.github.io/HelloWork/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=5FA8D3&center=true&vCenter=true&width=640&lines=Bienvenido+a+bordo+%F0%9F%9B%B0%EF%B8%8F;Full-stack+%C2%B7+Go+%C2%B7+Automatizaciones+con+IA;Dirijo+un+equipo+de+10+desarrolladores;Explorar+ideas.+Construir+soluciones." alt="Bienvenido a bordo. Full-stack, Go y automatizaciones con IA." />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=5FA8D3&center=true&vCenter=true&width=640&lines=Bienvenido+a+bordo+%F0%9F%9B%B0%EF%B8%8F;Fullstack+-+Desarrollo+Web+-+Automatizaciones;Tech+Lead+en+desarrollo+de+software;Explorar+ideas.+Construir+soluciones." alt="Bienvenido a bordo. Fullstack, desarrollo web y automatizaciones. Tech Lead en desarrollo de software." />
   </a>
 
   <p>
