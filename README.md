@@ -28,7 +28,6 @@
             '-._____.-'               Automatiza .... n8n · Asistentes con IA
       *                   *           Entregas ...... Git · GitHub Actions · CI/CD
                 .                     Docencia ...... +15 estudiantes en React, Next.js y Go
-    .                         *       Combustible ... Outer Wilds · Interstellar · No Man's Sky
 
                                       Misión ──────────────────────────────────────
                                       Convertir «¿y si pudiéramos…?» en software
@@ -37,12 +36,11 @@
 
 ### 🛰️ Bitácora de misiones
 
-| Misión | Qué es | Stack |
-| --- | --- | --- |
-| **[HelloWork](https://4drianc4.github.io/HelloWork/)** | Mi portafolio: un sistema solar navegable con mis proyectos. | React · TypeScript · Three.js |
-| **Ivento** | Gestión de eventos, mapas de recintos y registro de asistentes. | Angular · Express · PostgreSQL |
-| **Asistente Paseo Aranjuez** | Asistente conversacional para visitantes de un centro comercial. | n8n · JavaScript · IA |
-| **Inventarios · Digital Services** | Sistemas de inventario y procesos de negocio; dirijo arquitectura y equipo. | React · Go / Fiber · CI/CD |
+| Misión | Qué es | Stack | En vivo |
+| --- | --- | --- | --- |
+| **Gommunity** | Mi proyecto de grado: comunidades de barrio que se organizan, venden lo que producen y recaudan fondos para sus eventos. | React · TypeScript · Go / Fiber · PostgreSQL · Redis | [Ver demo →](https://gommunity.ivento.tech/) |
+| **TunariGuard** | Monitoreo de anomalías térmicas en el Parque Nacional Tunari con datos satelitales de la NASA. NASA Space Apps Challenge Cochabamba. | Angular · Leaflet · NASA FIRMS | [Ver demo →](https://tunariguard.ivento.tech/inicio) |
+| **HelloWork** | Mi portafolio: un sistema solar navegable con mis proyectos. | React · TypeScript · Three.js | [Ver sitio →](https://4drianc4.github.io/HelloWork/) |
 
 <sub>**[Ver capturas y detalles de cada proyecto →](https://4drianc4.github.io/HelloWork/#proyectos)**</sub>
 
@@ -95,8 +93,6 @@ Fuera del código me fascinan el espacio y la exploración. A veces explorar lo 
 
 **¿Una web para tu negocio, un sistema a medida o una automatización que te ahorre tareas?**<br />
 [Cuéntame tu idea por correo](mailto:camararequeadrianrafael@gmail.com) · [Conectemos en LinkedIn](https://www.linkedin.com/in/adrian-c-r/)
-
-<sub><i>Prometo hablar en humano. El código lo dejamos para después.</i></sub>
 
 <img src="https://komarev.com/ghpvc/?username=4drianC4&color=285A7D&style=flat-square&label=visitas+a+la+estaci%C3%B3n" alt="Contador de visitas" />
 
