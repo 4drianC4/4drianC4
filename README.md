@@ -17,21 +17,23 @@
 </div>
 
 ```text
-                *                     adrian@cochabamba
-      .                   .           ──────────────────────────────────────────────
-            .-'''''''-.               Rol ........... Director · Digital Services Develop
-    *     .'   .---.   '.     *       Tripulación ... 10 desarrolladores
-         /    (     )    \            Base .......... Cochabamba, Bolivia
- ~~~~~~~|~~~~~~'---'~~~~~~|~~~~~~~    Interfaces .... React · Next.js · Angular · TypeScript
-         \               /            Backend ....... Go · Fiber · Node.js · Express
-    .     '.           .'     .       Datos ......... PostgreSQL
-            '-._____.-'               Automatiza .... n8n · Asistentes con IA
-      *                   *           Entregas ...... Git · GitHub Actions · CI/CD
-                .                     Docencia ...... +15 estudiantes en React, Next.js y Go
-
-                                      Misión ──────────────────────────────────────
-                                      Convertir «¿y si pudiéramos…?» en software
-                                      que sirva hoy y se pueda mantener mañana.
+⢠⡶⣿⣿⠿⠷⠶⣦⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⣾⣿⡟⣱⣿⣿⣿⣷⣿⣿⣳⢦⡀⣀⣤⢶⣶⡖⢻⣿⣶⣶⣶⣤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   adrian@cochabamba
+⢸⣿⣧⢻⣿⣿⢩⠓⠛⠉⣫⠗⡏⢸⣿⣮⢿⣿⣮⡫⣿⣿⣿⣿⣿⣿⢶⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀   ──────────────────────────────────────────────
+⠀⣏⣿⡜⣿⣿⢠⠀⢠⣾⡗⠀⠀⠸⣿⣿⣇⡙⢿⣿⣶⣍⣙⠛⠊⡉⢉⣰⣿⣦⠀⠀⠀⠀⠀⠀⠀   Rol ........... Director · Digital Services Develop
+⠀⠘⢟⡿⣹⣿⣧⡑⢫⣿⢿⣶⡀⠀⠙⠟⠻⣿⣶⣭⣟⠿⢿⣿⣷⣾⣿⣿⣿⠝⣦⡀⠀⠀⠀⠀⠀   Tripulación ... 10 desarrolladores
+⠀⠀⠈⢻⣯⠝⣿⣷⡌⣿⢜⣿⣇⠀⢀⠀⠀⠈⠻⢿⣛⠿⣶⣾⣿⣿⡻⠍⠀⢠⣾⣧⠀⠀⠀⠀⠀   Base .......... Cochabamba, Bolivia
+⠀⠀⠀⠀⠙⢾⣜⢿⣿⣎⠳⡈⡻⣿⣦⠙⢦⡀⠀⠀⠚⠒⠀⠉⣩⣉⣴⣿⣻⣿⡧⢹⣦⠀⠀⠀⠀   Interfaces .... React · Next.js · Angular · TypeScript
+⠀⠀⠀⠀⢠⣷⠙⢧⡹⣿⣳⣝⢿⣮⠹⣷⣮⣴⠦⣤⣤⣝⣛⣫⣿⡿⢿⣿⡩⠁⢰⡿⡇⠀⠀⠀⠀   Backend ....... Go · Fiber · Node.js · Express
+⠀⠀⠀⠀⢸⣧⠀⠈⠹⣎⡻⣯⣷⣝⢷⣼⣿⣿⣭⣓⣯⣉⠙⠛⠗⠂⣠⣖⣴⠾⣟⢏⡇⠀⠀⠀⠀   Datos ......... PostgreSQL
+⠀⠀⠀⠀⠈⣿⢷⣄⠀⠀⠻⣬⡻⣾⣧⣝⠻⠿⠾⢿⣷⣿⣿⣿⣿⣿⣿⡿⢷⠋⠁⠊⡇⠀⠀⠀⠀   Automatiza .... n8n · Asistentes con IA
+⠀⠀⠀⠀⠀⢹⠫⣻⣮⣉⠂⢈⠻⣮⡻⢾⣷⣬⡛⠿⠷⠿⠟⠛⠻⠿⠗⡡⠤⣀⣠⣿⢡⡀⠀⠀⠀   Entregas ...... Git · GitHub Actions · CI/CD
+⠀⠀⠀⠀⠀⠈⣦⠱⠉⠻⣷⣄⠀⠈⠹⢦⣙⢿⣿⣦⣅⠈⠀⠀⠀⠀⠈⣊⣴⠋⣡⠷⣷⡻⣷⠀⠀   Docencia ...... +15 estudiantes en React, Next.js y Go
+⠀⠀⠀⠀⠀⠀⠈⢧⠀⢜⣮⢯⡛⠶⣄⠠⡙⢷⣯⡻⣿⣿⣦⣄⠛⠛⠉⢉⡥⢪⠋⠈⣽⣿⣽⣧⡀
+⠀⠀⠀⠀⠀⠀⠀⠘⠳⡀⠀⠀⠘⠀⠂⠅⠀⠀⠘⠹⣧⣬⣟⠿⣿⣧⣄⡀⢐⣃⣀⡠⢻⣿⢓⢻⢻   Misión ──────────────────────────────────────
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠦⣑⠨⠶⣦⣬⣒⣲⣦⣄⠀⠙⠻⢶⣝⣿⢿⣿⣿⣶⣶⣶⣴⣿⣿⢸⣷   Convertir «¿y si pudiéramos…?» en software
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠒⠬⣍⣛⡋⠉⠛⢛⣉⣩⠤⠉⠛⠰⢾⣭⣟⣳⠶⠶⢛⣣⣾⡿   que sirva hoy y se pueda mantener mañana.
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠉⠉⠁⠀⠀⠀⠀⠀⠀⠉⠉⠛⠛⠛⠛⠛⠛⠀
 ```
 
 ### 🛰️ Bitácora de misiones
